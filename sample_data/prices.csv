@@ -1,0 +1,4 @@
+option,price_per_gb_month,one_time_move_cost,expected_yearly_retrieval_cost
+Current storage,0.200,0,0
+Archive A,0.050,100,40
+Archive B,0.020,150,120
